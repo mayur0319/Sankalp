@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;Mayur;;;
+FN:Mayur
+ORG:Sankalp
+URL:http://test-sankalp-bucket.s3-website-ap-southeast-2.amazonaws.com
+item1.URL:https://www.youtube.com/@mayur
+item1.X-ABLabel:YouTube
+END:VCARD

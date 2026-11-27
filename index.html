@@ -2,7 +2,12 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0e1a17" />
+    <meta name="mobile-web-app-capable" content="yes" />
     <title>Mayur — Sankalp</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -21,14 +26,19 @@
       <p class="hero-tagline">
         Moments I love — captured in stills and stories on YouTube.
       </p>
-      <a
-        class="hero-cta"
-        href="https://www.youtube.com/@mayur"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Watch on YouTube
-      </a>
+      <div class="hero-actions">
+        <a
+          class="hero-cta"
+          href="https://www.youtube.com/@mayur"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Watch on YouTube
+        </a>
+        <a class="hero-cta hero-cta-secondary" href="contact.vcf" download="Mayur.vcf">
+          Save Contact
+        </a>
+      </div>
     </header>
 
     <main>
@@ -73,6 +83,16 @@
         >
           <span class="youtube-icon" aria-hidden="true"></span>
           youtube.com/@mayur
+        </a>
+      </section>
+
+      <section class="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading" class="section-title">Contact</h2>
+        <p class="section-copy">
+          Save Mayur to your phone contacts in one tap.
+        </p>
+        <a class="contact-save" href="contact.vcf" download="Mayur.vcf">
+          Save to Contacts
         </a>
       </section>
     </main>
